@@ -14,5 +14,7 @@
 }
 
 @media (width >= 768px) {
-  :root { --edge: 20px; }
+  :root {
+    --edge: 20px;
+  }
 }
